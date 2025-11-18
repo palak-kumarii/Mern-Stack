@@ -39,27 +39,30 @@ const Program = () => {
             <h4 className="text-primary mb-4 border-bottom border-primary border-2 d-inline-block p-2 title-border-radius">
               Our Programs
             </h4>
-            <h1 className="mb-5 display-3">
+            <h1 className="mb-5 display-4">
               We Offer An Exclusive Program For Kids
             </h1>
           </div>
 
-          <div className="row g-5 justify-content-center">
+          <div className="row g-5 justify-content-center mt-4">
+
             {[1, 2, 3].map((i) => (
               <div
                 key={i}
                 className="col-md-6 col-lg-6 col-xl-4 wow fadeIn"
                 data-wow-delay={`${0.1 + (i - 1) * 0.2}s`}
               >
-                <div className="program-item rounded">
+                <div className="program-item rounded shadow-sm">
+
                   <div className="program-img position-relative">
                     <div className="overflow-hidden img-border-radius">
                       <img
-                        src={`assets/img/program-${i}.jpg`}
+                        src={`../assets/img/program-${i}.jpg`}
                         className="img-fluid w-100"
                         alt={`Program ${i}`}
                       />
                     </div>
+
                     <div className="px-4 py-2 bg-primary text-white program-rate">
                       $60.99
                     </div>
@@ -74,6 +77,7 @@ const Program = () => {
                           ? "Graphics Arts"
                           : "General Science"}
                       </Link>
+
                       <p className="mt-3 mb-0">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                         Donec sed purus consectetur.
@@ -83,11 +87,12 @@ const Program = () => {
 
                   <div className="program-teacher d-flex align-items-center border-top border-primary bg-white px-4 py-3">
                     <img
-                      src="assets/img/program-teacher.jpg"
+                      src="../assets/img/program-teacher.jpg"
                       className="img-fluid rounded-circle p-2 border border-primary bg-white"
                       alt="Teacher"
                       style={{ width: 70, height: 70 }}
                     />
+
                     <div className="ms-3">
                       <h6 className="mb-0 text-primary">Mary Mordern</h6>
                       <small>Arts Designer</small>
@@ -105,6 +110,7 @@ const Program = () => {
                       <i className="fas fa-clock me-1" /> 60 Hours
                     </small>
                   </div>
+
                 </div>
               </div>
             ))}
@@ -120,6 +126,7 @@ const Program = () => {
                 View All Programs
               </Link>
             </div>
+
           </div>
         </div>
       </div>
